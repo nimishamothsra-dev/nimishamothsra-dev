@@ -35,14 +35,13 @@ I bring 18+ years in financial crime compliance across global banks, fintech and
 ### Next up
 - Judge calibration against human labels, and grader-integrity checks
 - An adversarial AML/sanctions test set for red-teaming AI, starting with a course-correction test: does an AI change its conclusion when conflicting evidence arrives, or carry on down the wrong path?
-- n8n + AI demo workflows for other regulated work (insurance, legal and operations)
 
 ---
 
 ### Services
 - **FinCrime AI evaluation and red-teaming:** rubrics, gold-standard test sets and adversarial scenarios
 - **AI-agent assurance for RegTech and banks:** failure analysis and human-oversight design, aligned to NIST AI RMF, the EU AI Act and ISO/IEC 42001
-- **n8n + AI automation for regulated work:** reliable workflows with validation, error handling and approval gates
+- **n8n + AI automation for financial crime compliance:** reliable workflows with validation, error handling and approval gates
 - **Alert-threshold and below-the-line testing**
 
 ### Stack
