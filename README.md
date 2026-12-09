@@ -23,9 +23,6 @@ I bring 18+ years in financial crime compliance across global banks, fintech and
 |---|---|---|
 | **FinCrime Intelligence Ecosystem** | Modular n8n system: collects sources, verifies research, produces evidence-linked briefs and case records. Tracks source and citation lineage and versions models and prompts. Every AI call goes through one model router and is traced to Langfuse and Arize AX. | Running daily (private); public showcase in preparation |
 | **FinCrime AI Evaluation Harness** | Evaluation datasets and experiments (Arize, Langfuse). Combines deterministic checks, citation-entailment rubrics and an observation-only LLM-as-judge. | Citation-integrity check working: on a brief with 50 quotation references, removing 3 triggered the expected fail. Write-up in progress. |
-| **Alert threshold study** | Score bands, below-the-line sampling and AI-triage cut-offs on 5,000 synthetic alert groups. | Analysis done (16–19 band yield 30.1% vs 21.7% for 20–24); write-up in progress |
-| **AI & agent register** | 29-field inventory for AI systems in financial crime: ownership, use case, data, materiality, oversight. | Field dictionary done; materiality method next |
-| **Agent incident taxonomy and register** | Public AI-agent incidents classified into behaviour classes, with severity and who must be told. | Version 1.0 built and tested (private); practitioner review next |
 | **Vendor AI regression gate** | Blocks a vendor's AI update to screening or alert triage when it loses recall in one category, even if overall recall holds, with a four-eyes approval record. | Version 1.0 built and tested (private); public release planned December |
 | **Agent decision record** | A tamper-evident audit record for AI-assisted decisions: what was decided, on which evidence, by which model version, approved by whom. | Version 1.0 built and tested (private); public release planned December |
 
