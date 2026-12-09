@@ -21,13 +21,13 @@ I bring 18+ years in financial crime compliance across global banks, fintech and
 
 | Project | What it does | Status |
 |---|---|---|
-| **FinCrime Intelligence Ecosystem** | Modular n8n system: collects sources, verifies research, produces evidence-linked briefs and case records. Tracks source and citation lineage and versions models and prompts. Every AI call goes through one model router and is traced to Langfuse and Arize AX. | Running daily (private); public showcase in preparation |
-| **FinCrime AI Evaluation Harness** | Evaluation datasets and experiments (Arize, Langfuse). Combines deterministic checks, citation-entailment rubrics and an observation-only LLM-as-judge. | Citation-integrity check working: on a brief with 50 quotation references, removing 3 triggered the expected fail. Write-up in progress. |
-| **Vendor AI regression gate** | Blocks a vendor's AI update to screening or alert triage when it loses recall in one category, even if overall recall holds, with a four-eyes approval record. | Version 1.0 built and tested (private); public release planned December |
-| **Agent decision record** | A tamper-evident audit record for AI-assisted decisions: what was decided, on which evidence, by which model version, approved by whom. | Version 1.0 built and tested (private); public release planned December |
+| **FinCrime Intelligence Ecosystem** | Modular n8n system built to collect sources, verify research and produce evidence-linked briefs and case records. Tracks source and citation lineage and versions models and prompts. Every AI call goes through one model router and is traced to Langfuse and Arize AX. | Runs twice a week (private); research-brief stage built, first full run pending |
+| **FinCrime AI Evaluation Harness** | Evaluation datasets and experiments (Arize, Langfuse). Combines deterministic checks, citation-entailment rubrics and an observation-only LLM-as-judge. | Controlled test: removing one supporting quotation (3 of 50 quote references) turned the exact-quote check from pass to fail; the other eight checks still passed. Write-up in progress. |
+| **Vendor AI regression gate** | Blocks a vendor's AI update to screening or alert triage when it loses recall in one category, even if overall recall holds, with a four-eyes approval record. | Version 1.0 built and engineering-tested (private) |
+| **Agent decision record** | A tamper-evident audit record for AI-assisted decisions: what was decided, on which evidence, by which model version, approved by whom. | Version 1.0 built and engineering-tested (private) |
 
 ### Done recently
-- Tracing and observability for live n8n workflows: every AI call is traced (OpenTelemetry) to Langfuse and Arize AX
+- Tracing and observability for live n8n workflows: every AI call is logged and exported daily as OpenTelemetry traces to Langfuse and Arize AX
 
 ### Next up
 - Judge calibration against human labels, and grader-integrity checks
